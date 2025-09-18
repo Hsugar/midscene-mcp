@@ -1,0 +1,23 @@
+{
+  "name": "midscene",
+  "version": "1.0.0",
+  "description": "基于 Midscene Web 的 MCP (Model Context Protocol) 服务器。",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "demo": "npx tsx demo.ts",
+    "demo-current-tab": "npx tsx demo-current-tab.ts",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@midscene/mcp": "^0.28.9",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@midscene/web": "^0.28.9",
+    "tsx": "^4.20.5"
+  }
+}
